@@ -1,6 +1,7 @@
 interface Resume {
   name: string;
   description: string;
+  summary: string;
   contacts: {
     path: string;
     name: string;

@@ -1,6 +1,9 @@
 export const resume: Resume = {
   name: "Kittiphan Nilprakobkul",
-  description: "Full Stack Software Engineer based in Bangkok, Thailand",
+  description:
+    "Senior Software Engineer · Acting Tech Lead · Bangkok, Thailand",
+  summary:
+    "Senior Software Engineer with 7+ years of experience across loyalty, fintech and high-traffic media platforms. I currently lead a backend team at POINTX, where I drive the core loyalty platform, the XTravel integration with Expedia and the AWS-to-Azure cloud migration. I work across the stack with Java / Kotlin Spring Boot, Node.js, Next.js and MongoDB, and I focus on reliable delivery, growing engineers and bringing AI-assisted development into everyday team workflows.",
   contacts: [
     {
       path: "/resume/icons/contact/linkedin.svg",
@@ -15,10 +18,56 @@ export const resume: Resume = {
     {
       path: "/resume/icons/contact/email.png",
       name: "n_kittiphan@hotmail.com",
-      link: "mailto: n_kittiphan@hotmail.com?subject=Hello Stamp",
+      link: "mailto:n_kittiphan@hotmail.com?subject=Hello%20Stamp",
     },
   ],
   skills: [
+    {
+      topic: "Programming Language",
+      skill: [
+        {
+          path: "/resume/icons/technology/java.svg",
+          name: "Java",
+        },
+        {
+          path: "/resume/icons/technology/kotlin.svg",
+          name: "Kotlin",
+        },
+        {
+          path: "/resume/icons/technology/js.svg",
+          name: "JavaScript",
+        },
+        {
+          path: "/resume/icons/technology/typescript.svg",
+          name: "TypeScript",
+        },
+        {
+          path: "/resume/icons/technology/sql.png",
+          name: "SQL",
+        },
+      ],
+    },
+    {
+      topic: "Backend",
+      skill: [
+        {
+          path: "/resume/icons/technology/spring.svg",
+          name: "Spring Boot",
+        },
+        {
+          path: "/resume/icons/technology/nest.svg",
+          name: "NestJS",
+        },
+        {
+          path: "/resume/icons/technology/nodejs.svg",
+          name: "Node.js",
+        },
+        {
+          path: "/resume/icons/technology/express.svg",
+          name: "Express",
+        },
+      ],
+    },
     {
       topic: "Frontend",
       skill: [
@@ -29,14 +78,6 @@ export const resume: Resume = {
         {
           path: "/resume/icons/technology/css.svg",
           name: "CSS",
-        },
-        {
-          path: "/resume/icons/technology/js.svg",
-          name: "Javascript",
-        },
-        {
-          path: "/resume/icons/technology/typescript.svg",
-          name: "Typescript",
         },
         {
           path: "/resume/icons/technology/react.svg",
@@ -65,49 +106,19 @@ export const resume: Resume = {
       ],
     },
     {
-      topic: "Backend",
-      skill: [
-        {
-          path: "/resume/icons/technology/nest.svg",
-          name: "NestJS",
-        },
-        {
-          path: "/resume/icons/technology/nodejs.svg",
-          name: "NodeJS",
-        },
-        {
-          path: "/resume/icons/technology/express.svg",
-          name: "Express",
-        },
-      ],
-    },
-    {
-      topic: "Query Language",
-      skill: [
-        {
-          path: "/resume/icons/technology/graph.svg",
-          name: "GraphQL",
-        },
-        {
-          path: "/resume/icons/technology/sql.png",
-          name: "SQL",
-        },
-      ],
-    },
-    {
       topic: "Database",
       skill: [
+        {
+          path: "/resume/icons/technology/mongodb.svg",
+          name: "MongoDB",
+        },
         {
           path: "/resume/icons/technology/mysql.svg",
           name: "MySQL",
         },
         {
           path: "/resume/icons/technology/prosgresql.svg",
-          name: "ProsgresQL",
-        },
-        {
-          path: "/resume/icons/technology/mongodb.svg",
-          name: "MongoDB",
+          name: "PostgreSQL",
         },
         {
           path: "/resume/icons/technology/redis.svg",
@@ -124,15 +135,37 @@ export const resume: Resume = {
       ],
     },
     {
-      topic: "Web proxy",
+      topic: "API & Integration",
       skill: [
         {
-          path: "/resume/icons/technology/nginx.png",
-          name: "NGINX",
+          path: "/resume/icons/technology/graph.svg",
+          name: "GraphQL",
         },
         {
-          path: "/resume/icons/technology/lua.png",
-          name: "Lua",
+          path: "/resume/icons/technology/kafka.svg",
+          name: "Kafka",
+        },
+      ],
+    },
+    {
+      topic: "Cloud",
+      skill: [
+        {
+          path: "/resume/icons/technology/azure.svg",
+          name: "Azure",
+        },
+        {
+          path: "/resume/icons/technology/aws.svg",
+          name: "AWS",
+        },
+      ],
+    },
+    {
+      topic: "Security / Identity",
+      skill: [
+        {
+          path: "/resume/icons/technology/keycloak.svg",
+          name: "Keycloak",
         },
       ],
     },
@@ -151,6 +184,44 @@ export const resume: Resume = {
           path: "/resume/icons/technology/gitlab.png",
           name: "GitLab CI",
         },
+        {
+          path: "/resume/icons/technology/unleash.png",
+          name: "Unleash",
+        },
+      ],
+    },
+    {
+      topic: "Web proxy",
+      skill: [
+        {
+          path: "/resume/icons/technology/nginx.png",
+          name: "NGINX",
+        },
+        {
+          path: "/resume/icons/technology/lua.png",
+          name: "Lua",
+        },
+      ],
+    },
+    {
+      topic: "Observability",
+      skill: [
+        {
+          path: "/resume/icons/technology/elk.svg",
+          name: "ELK Stack",
+        },
+        {
+          path: "/resume/icons/technology/newrelic.png",
+          name: "New Relic",
+        },
+        {
+          path: "/resume/icons/technology/gke.png",
+          name: "GKE",
+        },
+        {
+          path: "/resume/icons/technology/ga.png",
+          name: "Google Analytics",
+        },
       ],
     },
     {
@@ -167,19 +238,15 @@ export const resume: Resume = {
       ],
     },
     {
-      topic: "Monitoring",
+      topic: "AI Tools",
       skill: [
         {
-          path: "/resume/icons/technology/newrelic.png",
-          name: "Newrelic",
+          path: "/resume/icons/technology/copilot.svg",
+          name: "GitHub Copilot",
         },
         {
-          path: "/resume/icons/technology/gke.png",
-          name: "GKE",
-        },
-        {
-          path: "/resume/icons/technology/ga.png",
-          name: "Google Analytic",
+          path: "/resume/icons/technology/claude.svg",
+          name: "Claude Code",
         },
       ],
     },
@@ -187,12 +254,8 @@ export const resume: Resume = {
       topic: "Collaboration",
       skill: [
         {
-          path: "/resume/icons/technology/git.svg",
-          name: "Git",
-        },
-        {
-          path: "/resume/icons/technology/confluence.svg",
-          name: "Confluence",
+          path: "/resume/icons/technology/bruno.svg",
+          name: "Bruno",
         },
         {
           path: "/resume/icons/technology/postman.svg",
@@ -203,25 +266,12 @@ export const resume: Resume = {
           name: "Jira",
         },
         {
+          path: "/resume/icons/technology/confluence.svg",
+          name: "Confluence",
+        },
+        {
           path: "/resume/icons/technology/team.svg",
-          name: "Microsoft team",
-        },
-        {
-          path: "/resume/icons/technology/slack.svg",
-          name: "Slack",
-        },
-      ],
-    },
-    {
-      topic: "Others",
-      skill: [
-        {
-          path: "/resume/icons/technology/solr.png",
-          name: "Solr",
-        },
-        {
-          path: "/resume/icons/technology/webpack.svg",
-          name: "Webpack",
+          name: "Microsoft Teams",
         },
       ],
     },
@@ -232,37 +282,69 @@ export const resume: Resume = {
       details: [
         {
           name: "POINTX COMPANY LIMITED",
-          subheader: "Senior Software Engineer (Acting Squad Lead)",
+          subheader: "Senior Software Engineer (Acting Tech Lead)",
           dateTime: "Mar 2025 - Present",
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
               label:
-                "Lead a backend engineering group of 3–5 developers, supported by a shared QA resource",
+                "Lead a backend engineering team and hold regular 1-on-1s with team members",
             },
             {
               selector: "item",
               label:
-                "Own delivery planning, backlog prioritization, and sprint execution",
+                "Conduct technical interviews and evaluate candidates for team hiring",
             },
             {
               selector: "item",
               label:
-                "Coordinate requirement clarification with Product Owners and manage cross-team dependencies",
+                "Own delivery planning, backlog prioritization and sprint execution",
             },
             {
               selector: "item",
               label:
-                "Conduct technical interviews and evaluate candidates for team hiring, ensuring skill fit and culture alignment",
+                "Gather requirements with Product Owners together with Partnership, Commercial and Marketing teams",
             },
             {
               selector: "item",
               label:
-                "Supported the cloud migration from AWS to Azure by assisting in application code changes and environment configuration",
+                "Coordinate with Infra, Security and Data Platform teams to manage cross-team dependencies",
+            },
+            {
+              selector: "item",
+              label:
+                "Introduced agentic AI tools (Claude Code, GitHub Copilot) into the team's development workflow",
+            },
+            {
+              selector: "label",
+              label: "Key Projects",
+            },
+            {
+              selector: "item",
+              label:
+                "<b>Core Loyalty Platform</b> – Led the development of the Earn Engine, Campaign Mission and Privilege systems in collaboration with SCB TechX developers",
+            },
+            {
+              selector: "item",
+              label:
+                "<b>XTravel (with Expedia)</b> – Led the development team and owned technical discussions and integration with Expedia",
+            },
+            {
+              selector: "item",
+              label:
+                "<b>AWS-to-Azure Cloud Migration</b> – Led the migration as project owner on the POINTX side, managing SCB TechX as the delivery partner and overseeing application changes and environment configuration",
+            },
+            {
+              selector: "label",
+              label: "Awards",
+            },
+            {
+              selector: "item",
+              label: "2026 Core Competencies – Proactivity",
             },
             {
               selector: "label",
@@ -271,6 +353,10 @@ export const resume: Resume = {
             {
               selector: "item",
               label: "Java / Kotlin Spring Boot",
+            },
+            {
+              selector: "item",
+              label: "Node.js",
             },
             {
               selector: "item",
@@ -313,12 +399,12 @@ export const resume: Resume = {
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
               label:
-                "Supported core system development during SCBX to POINTX spin-off, ensuring business continuity",
+                "Supported core system development during the SCBX-to-POINTX spin-off, ensuring business continuity",
             },
             {
               selector: "item",
@@ -328,7 +414,7 @@ export const resume: Resume = {
             {
               selector: "item",
               label:
-                "Formed and led a cross-functional squad delivering accounting, tax, reconciliation, and settlement platforms",
+                "Formed and led a cross-functional squad delivering accounting, tax, reconciliation and settlement platforms",
             },
             {
               selector: "label",
@@ -337,6 +423,10 @@ export const resume: Resume = {
             {
               selector: "item",
               label: "Java / Kotlin Spring Boot",
+            },
+            {
+              selector: "item",
+              label: "Node.js",
             },
             {
               selector: "item",
@@ -375,33 +465,34 @@ export const resume: Resume = {
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
-            },
-            {
-              selector: "item",
-              label: "Developed website sanook.com using Next.js and NestJS",
-            },
-            {
-              selector: "item",
-              label: "Maintained NGINX web server",
+              label: "Highlights",
             },
             {
               selector: "item",
               label:
-                "Optimized web performance to support high-traffic peak hours e.g. lottery day",
+                "Developed and maintained sanook.com, a high-traffic Thai web portal, using Next.js and NestJS",
             },
             {
               selector: "item",
-              label: "Improved Core Web Vitals",
-            },
-            {
-              selector: "item",
-              label: "Monitored website after launhing",
+              label: "Maintained NGINX + Lua web servers and caching layers",
             },
             {
               selector: "item",
               label:
-                "Collaborated with Project Manager / Designer / Tester / Infra / SEO / Ads",
+                "Optimized performance to handle traffic peaks such as lottery result days",
+            },
+            {
+              selector: "item",
+              label: "Improved Core Web Vitals across the site",
+            },
+            {
+              selector: "item",
+              label: "Monitored production health after each release",
+            },
+            {
+              selector: "item",
+              label:
+                "Collaborated with Project Management, Design, QA, Infra, SEO and Ads teams",
             },
             {
               selector: "label",
@@ -437,19 +528,16 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "Gitlab (Version Control & CI/CD)",
+              label: "GitLab (Version Control & CI/CD)",
             },
             {
               selector: "item",
-              label: "Docker / Kubenetes (GKE)",
+              label: "Docker / Kubernetes (GKE)",
             },
             {
               selector: "item",
-              label: "Google Analytic / Google Tag Manager",
-            },
-            {
-              selector: "item",
-              label: "Google Ads Manager",
+              label:
+                "Google Analytics / Tag Manager / Ad Manager / Search Console",
             },
             {
               selector: "item",
@@ -457,15 +545,7 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "Google Search Console",
-            },
-            {
-              selector: "item",
-              label: "Jira (Project Management)",
-            },
-            {
-              selector: "item",
-              label: "Wiki (Documentation)",
+              label: "Jira / Wiki",
             },
           ],
         },
@@ -476,28 +556,31 @@ export const resume: Resume = {
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
               label:
-                "Developed frontend features for Refinitiv Workspace platform",
+                "Developed frontend features for Refinitiv Workspace, a financial data and analytics platform",
             },
             {
               selector: "item",
-              label: "Ensure the technical feasibility of the requirements",
+              label:
+                "Assessed the technical feasibility of requirements with Product and Design",
             },
             {
               selector: "item",
-              label: "Optimized web application for the best performance",
+              label:
+                "Optimized web application performance, including offloading work to Web Workers",
             },
             {
               selector: "item",
-              label: "Collaborated with UX/UI Designer / QA / PM",
+              label:
+                "Collaborated with UX/UI Designers, QA and Product Managers",
             },
             {
               selector: "item",
-              label: "Work in an agile team and English environment",
+              label: "Worked in an agile, English-speaking international team",
             },
             {
               selector: "label",
@@ -505,15 +588,15 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "HTML, CSS, Javascript",
+              label: "HTML, CSS, JavaScript",
             },
             {
               selector: "item",
-              label: "Angular, Typescript, RxJS",
+              label: "Angular, TypeScript, RxJS",
             },
             {
               selector: "item",
-              label: "Polymer1",
+              label: "Polymer 1",
             },
             {
               selector: "item",
@@ -533,7 +616,7 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "Jira, Confluence, Microsoft team (Collaboration)",
+              label: "Jira, Confluence, Microsoft Teams (Collaboration)",
             },
           ],
         },
@@ -544,19 +627,19 @@ export const resume: Resume = {
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
-              label: "Participated in National Digital ID project",
+              label: "Participated in the National Digital ID (NDID) project",
             },
             {
               selector: "item",
-              label: "Implement automated testing using Robot Framework",
+              label: "Implemented automated tests using Robot Framework",
             },
             {
               selector: "item",
-              label: "Tested API using Postman",
+              label: "Tested APIs using Postman",
             },
             {
               selector: "label",
@@ -601,7 +684,7 @@ export const resume: Resume = {
             {
               selector: "item",
               label:
-                "<b>Elective Courses: </b>Data Science and Engineering, Artificial intelligence, Cloud computing, Computer Security, MERN Stack, High Tech Entrepreneurship",
+                "<b>Elective Courses: </b>Data Science and Engineering, Artificial Intelligence, Cloud Computing, Computer Security, MERN Stack, High Tech Entrepreneurship",
             },
           ],
         },
@@ -611,27 +694,28 @@ export const resume: Resume = {
       sectionName: "PROJECTS",
       details: [
         {
-          name: "One Page Summary Generator for AQI and PM2.5",
+          name: "One Page Summary Generator for AQI and PM2.5 (No longer maintained)",
           subheader: "",
           link: "https://asastamp.github.io/AQI-mnre13/",
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
               label:
-                "Visualized and Generated AQI and PM2.5 information in Eastern Thailand",
-            },
-            {
-              selector: "item",
-              label: "Implemented feature save one page as an image",
+                "Visualized AQI and PM2.5 data for Eastern Thailand as a one-page daily summary",
             },
             {
               selector: "item",
               label:
-                "Implemented feature send the image to LINE via LINE Notify",
+                "Rendered the summary page to an image on the server with Puppeteer",
+            },
+            {
+              selector: "item",
+              label:
+                "Sent the image to LINE groups on a schedule via LINE Notify",
             },
             {
               selector: "label",
@@ -639,44 +723,43 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "Angular2+ including scss, typescript, rxjs",
+              label: "Angular 2+, SCSS, TypeScript, RxJS",
             },
             {
               selector: "item",
-              label: "NodeJS including express",
+              label: "Node.js / Express",
             },
             {
               selector: "item",
-              label: "Firebase (using for storing the data)",
+              label: "Firebase (data storage)",
             },
             {
               selector: "item",
-              label:
-                "Puppeteer (using for generating the screenshot from backend side)",
+              label: "Puppeteer (server-side screenshots)",
             },
             {
               selector: "item",
-              label:
-                "Cronjobs (using for setting interval to generate the image)",
+              label: "Cron jobs (scheduled generation)",
             },
             {
               selector: "item",
-              label: "LINE Notify (using for sending the image to LINE)",
+              label: "LINE Notify (delivery to LINE)",
             },
           ],
         },
         {
-          name: "Thai Chess Record Converter (Closed)",
+          name: "Thai Chess Record Converter (No longer maintained)",
           subheader: "",
           link: "https://asastamp.github.io/playok-converter/",
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
-              label: "Convert Thai Chess record from English to Thai",
+              label:
+                "Converted Thai Chess (Makruk) game records from English to Thai notation",
             },
             {
               selector: "label",
@@ -689,36 +772,32 @@ export const resume: Resume = {
           ],
         },
         {
-          name: "Book Recommendation System For Library (Closed)",
+          name: "Book Recommendation System For Library (No longer maintained)",
           subheader: "",
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
-              label:
-                "Recommend the appropiated books which is grouped by faculty",
+              label: "Recommended relevant books for each faculty",
             },
             {
               selector: "item",
-              label:
-                "Recommend the appropiated books by the title of the book using NLP",
+              label: "Recommended similar books by title using NLP",
             },
             {
               selector: "item",
-              label:
-                "Recommend the personalized books by the borrowing history",
+              label: "Recommended personalized books from borrowing history",
             },
             {
               selector: "item",
-              label:
-                "Data Preparation, Data Cleansing, Data Analysis with Python Library",
+              label: "Prepared, cleaned and analyzed library data with Python",
             },
             {
               selector: "item",
-              label: "Developed web application to display recommended books",
+              label: "Developed a web application to display recommendations",
             },
             {
               selector: "label",
@@ -727,7 +806,7 @@ export const resume: Resume = {
             {
               selector: "item",
               label:
-                "Python Library (Psycopg2, Pandas, PythaiNLP, Scikit-learn, Pyspark)",
+                "Python (psycopg2, pandas, PyThaiNLP, scikit-learn, PySpark)",
             },
             {
               selector: "item",
@@ -735,7 +814,7 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "NodeJS / Express",
+              label: "Node.js / Express",
             },
             {
               selector: "item",
@@ -743,25 +822,25 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "ProsgresQL",
+              label: "PostgreSQL",
             },
           ],
         },
         {
-          name: "GenEd LINE Chatbot (Closed)",
+          name: "GenEd LINE Chatbot (No longer maintained)",
           subheader: "",
           descriptions: [
             {
               selector: "label",
-              label: "Descriptions",
+              label: "Highlights",
             },
             {
               selector: "item",
-              label: "Recommend GenEd Chula with LINE Chatbot",
+              label: "Recommended Chula GenEd courses through a LINE chatbot",
             },
             {
               selector: "item",
-              label: "Data scraping with Python Library",
+              label: "Scraped course data with Python",
             },
             {
               selector: "label",
@@ -769,7 +848,7 @@ export const resume: Resume = {
             },
             {
               selector: "item",
-              label: "Python Library (Beautyful Soup, Pandas)",
+              label: "Python (Beautiful Soup, pandas)",
             },
             {
               selector: "item",

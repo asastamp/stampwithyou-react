@@ -4,7 +4,20 @@ import Link from "next/link";
 
 import { resume } from "./config";
 
-export default async function Resume() {
+function SectionRibbon({ title }: { title: string }) {
+  return (
+    <div
+      className="flex justify-center items-center h-12 bg-[#a60e32] w-9/12 text-white p-5"
+      style={{
+        clipPath: "polygon(100% 0%, 85% 50%, 100% 100%, 0 100%, 15% 50%, 0 0)",
+      }}
+    >
+      <h2 className="text-l font-light text-center md:text-xl">{title}</h2>
+    </div>
+  );
+}
+
+export default function Resume() {
   return (
     <section>
       <div className="h-20 flex items-center justify-center md:h-28">
@@ -12,7 +25,7 @@ export default async function Resume() {
           <Image
             className="hover:cursor-pointer object-contain"
             src="/resume/logo.png"
-            alt="logo"
+            alt="Stamp with you logo"
             width={156}
             height={70}
             priority
@@ -25,7 +38,7 @@ export default async function Resume() {
             <Image
               className="w-52 h-52 mr-0 md:mr-10 rounded-full object-contain hover:shadow-2xl lg:mr-0"
               src="/resume/profile.png"
-              alt="profile"
+              alt={`Photo of ${resume.name}`}
               width={200}
               height={200}
               priority
@@ -48,13 +61,14 @@ export default async function Resume() {
                     <Link
                       href={contact.link}
                       target="_blank"
+                      rel="noopener noreferrer"
                       className="contents"
                     >
                       <Image
                         src={contact.path}
                         width={30}
                         height={30}
-                        alt="contact-icon"
+                        alt=""
                         className="object-contain"
                       />
                       <div className="hover:bg-[#a60e32] hover:text-[white] text-sm max-w-[200px] p-2">
@@ -68,7 +82,7 @@ export default async function Resume() {
           </div>
           <div className="mb-6">
             <h2 className="text-2xl font-medium text-center">
-              EXPEREINCED TOOL
+              SKILLS &amp; TOOLS
             </h2>
             {resume.skills.map((skill) => (
               <div key={skill.topic}>
@@ -83,7 +97,8 @@ export default async function Resume() {
                     >
                       <Image
                         src={subSkill.path}
-                        alt="skill-icon"
+                        alt=""
+                        aria-hidden
                         className="mr-2.5 w-8 h-8 object-contain"
                         width={32}
                         height={32}
@@ -107,39 +122,43 @@ export default async function Resume() {
               {resume.description}
             </div>
           </div>
+          <div className="mb-5">
+            <div className="flex flex-col items-center bg-[#fd79a8]">
+              <SectionRibbon title="SUMMARY" />
+              <p className="bg-white w-11/12 p-5 mb-5 font-light leading-relaxed">
+                {resume.summary}
+              </p>
+            </div>
+          </div>
           {resume.mainSection.map((section) => (
             <div key={section.sectionName} className="mb-5">
               <div className="flex flex-col items-center bg-[#fd79a8] ">
-                <div
-                  className="flex justify-center items-center h-12 bg-[#a60e32] w-9/12 text-white p-5"
-                  style={{
-                    clipPath:
-                      "polygon(100% 0%, 85% 50%, 100% 100%, 0 100%, 15% 50%, 0 0)",
-                  }}
-                >
-                  <h2 className="text-l font-light text-center md:text-xl">
-                    {section.sectionName}
-                  </h2>
-                </div>
+                <SectionRibbon title={section.sectionName} />
                 <div className="bg-white w-11/12 p-5 mb-5">
                   {section.details.map((detail) => (
-                    <div
+                    <article
                       key={detail.name}
-                      className="mb-3 pb-3 border-b border-b-gray-300 border-solid last:border-b-0"
+                      className="mb-3 pb-3 border-b border-b-gray-300 border-solid last:border-b-0 break-inside-avoid"
                     >
-                      <div className="flex justify-between">
+                      <div className="flex justify-between gap-4">
                         <h3 className="text-xl font-semibold">{detail.name}</h3>
                         {detail.dateTime && (
-                          <h3 className="hidden text-lg text-[#a60e32] font-light md:block">
+                          <p className="hidden shrink-0 text-lg text-[#a60e32] font-light md:block">
                             {detail.dateTime}
-                          </h3>
+                          </p>
                         )}
                         {detail.link && (
-                          <Link href={detail.link} target="_blank">
+                          <Link
+                            href={detail.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Open ${detail.name}`}
+                            className="shrink-0"
+                          >
                             <Image
                               className="w-8"
                               src="/resume/icons/link.svg"
-                              alt="link"
+                              alt=""
                               width={32}
                               height={32}
                             />
@@ -150,14 +169,14 @@ export default async function Resume() {
                         {detail.subheader}
                       </div>
                       {detail.dateTime && (
-                        <h3 className="block text-base md:text-lg text-[#a60e32] font-light md:hidden">
+                        <p className="block text-base md:text-lg text-[#a60e32] font-light md:hidden">
                           {detail.dateTime}
-                        </h3>
+                        </p>
                       )}
                       <div className="mt-3">
-                        {detail.descriptions.map((description) => (
+                        {detail.descriptions.map((description, index) => (
                           <div
-                            key={description.selector}
+                            key={index}
                             className={
                               description.selector === "label"
                                 ? "my-2 font-semibold"
@@ -169,7 +188,7 @@ export default async function Resume() {
                           ></div>
                         ))}
                       </div>
-                    </div>
+                    </article>
                   ))}
                 </div>
               </div>
